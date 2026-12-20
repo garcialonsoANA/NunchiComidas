@@ -1,4 +1,4 @@
-<!DOCTYPE html>
+﻿<!DOCTYPE html>
 <html lang="es">
 <head>
   <meta charset="UTF-8" />
@@ -256,3 +256,1073 @@
       justify-content: space-between;
       gap: 10px;
       background: var(--bg);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 12px 14px;
+      font-size: 0.95em;
+      text-align: left;
+      cursor: pointer;
+      min-height: 50px;
+      color: var(--text);
+      font-family: inherit;
+    }
+
+    .ing-pill.added {
+      background: var(--olive-light);
+      border-color: var(--olive);
+      color: var(--olive);
+      font-weight: 700;
+    }
+
+    .ing-tick {
+      font-size: 1.1em;
+      font-weight: 700;
+      flex-shrink: 0;
+    }
+
+    /* Botones grandes */
+    .btn {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      width: 100%;
+      min-height: 54px;
+      border-radius: 15px;
+      border: none;
+      font-size: 1em;
+      font-weight: 700;
+      font-family: inherit;
+      cursor: pointer;
+      padding: 12px 16px;
+      margin-bottom: 10px;
+    }
+
+    .btn-primary { background: var(--olive); color: #fff; }
+    .btn-secondary { background: var(--terracotta); color: #fff; }
+    .btn-soft { background: var(--sand); color: var(--text); border: 1px solid var(--border); }
+    .btn-small { min-height: 44px; padding: 8px 14px; width: auto; font-size: 0.9em; margin-bottom: 0; }
+
+    .eating-out-box {
+      text-align: center;
+      padding: 24px 12px;
+      color: var(--muted);
+    }
+
+    /* Compra */
+    .add-row {
+      display: flex;
+      gap: 8px;
+      margin-bottom: 16px;
+    }
+
+    .text-input {
+      flex: 1;
+      min-height: 52px;
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 10px 14px;
+      font-size: 1em;
+      font-family: inherit;
+      background: #fff;
+      color: var(--text);
+    }
+
+    .shop-list {
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+      margin: 0;
+      padding: 0;
+      list-style: none;
+    }
+
+    .shop-item {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 10px 12px;
+      min-height: 56px;
+      touch-action: pan-y;
+    }
+
+    .shop-item.dragging {
+      opacity: 0.7;
+      border-color: var(--olive);
+      background: var(--olive-light);
+    }
+
+    .drag-handle {
+      color: var(--muted);
+      font-size: 1.3em;
+      padding: 4px 6px;
+      cursor: grab;
+      user-select: none;
+      touch-action: none;
+    }
+
+    .shop-check {
+      flex: 1;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      cursor: pointer;
+      min-height: 40px;
+    }
+
+    .check-circle {
+      width: 26px;
+      height: 26px;
+      border-radius: 50%;
+      border: 2px solid var(--olive);
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+      font-size: 0.85em;
+      font-weight: 700;
+      color: #fff;
+    }
+
+    .shop-item.done .check-circle {
+      background: var(--olive);
+    }
+
+    .shop-item.done .shop-label {
+      text-decoration: line-through;
+      color: var(--muted);
+    }
+
+    .del-btn {
+      background: transparent;
+      border: none;
+      color: var(--danger);
+      font-size: 1.15em;
+      padding: 8px;
+      cursor: pointer;
+      min-width: 44px;
+      min-height: 44px;
+      border-radius: 10px;
+    }
+
+    .section-divider {
+      font-size: 0.88em;
+      font-weight: 700;
+      color: var(--muted);
+      margin: 20px 0 8px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+
+    /* Ideas */
+    .filter-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-bottom: 14px;
+    }
+
+    .recipe-meta {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-bottom: 10px;
+    }
+
+    .meta-tag {
+      background: var(--sand);
+      border-radius: 999px;
+      padding: 4px 10px;
+      font-size: 0.8em;
+      color: var(--muted);
+      font-weight: 700;
+    }
+
+    .fav-btn {
+      background: var(--sand);
+      border: 1px solid var(--border);
+      border-radius: 999px;
+      padding: 6px 12px;
+      font-size: 0.85em;
+      font-weight: 700;
+      cursor: pointer;
+      color: var(--text);
+      min-height: 40px;
+      white-space: nowrap;
+    }
+
+    .fav-btn.active {
+      background: #FDF3DC;
+      border-color: #D7A438;
+      color: #825D0A;
+    }
+
+    .steps-list {
+      margin: 10px 0 0;
+      padding-left: 20px;
+    }
+    .steps-list li { margin-bottom: 8px; }
+
+    /* Modal NunchiReceta */
+    .modal-backdrop {
+      position: fixed;
+      inset: 0;
+      background: rgba(44, 42, 41, 0.45);
+      display: none;
+      align-items: flex-end;
+      justify-content: center;
+      z-index: 50;
+      padding: 12px;
+    }
+    .modal-backdrop.open { display: flex; }
+
+    .modal-sheet {
+      background: var(--bg);
+      border-radius: 22px;
+      width: 100%;
+      max-width: 560px;
+      max-height: 90vh;
+      overflow-y: auto;
+      padding: 20px;
+      border: 1px solid var(--border);
+    }
+
+    .modal-sheet label {
+      display: block;
+      font-weight: 700;
+      font-size: 0.9em;
+      margin: 12px 0 4px;
+    }
+
+    .modal-sheet textarea {
+      width: 100%;
+      min-height: 96px;
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 10px 14px;
+      font-size: 1em;
+      font-family: inherit;
+      background: #fff;
+      color: var(--text);
+    }
+
+    /* Toast */
+    .toast {
+      position: fixed;
+      bottom: 88px;
+      left: 50%;
+      transform: translateX(-50%);
+      background: var(--text);
+      color: #fff;
+      padding: 10px 18px;
+      border-radius: 999px;
+      font-size: 0.9em;
+      font-weight: 700;
+      opacity: 0;
+      pointer-events: none;
+      transition: opacity 0.2s;
+      z-index: 60;
+      white-space: nowrap;
+    }
+    .toast.show { opacity: 1; }
+
+    /* Barra inferior */
+    nav.bottom-nav {
+      position: fixed;
+      bottom: 0;
+      left: 0;
+      right: 0;
+      background: #fff;
+      border-top: 1px solid var(--border);
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      height: 76px;
+      z-index: 30;
+    }
+
+    .nav-btn {
+      background: transparent;
+      border: none;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 2px;
+      font-family: inherit;
+      font-size: 0.85em;
+      font-weight: 700;
+      color: var(--muted);
+      cursor: pointer;
+      position: relative;
+    }
+
+    .nav-btn .nav-icon { font-size: 1.35em; line-height: 1; }
+    .nav-btn.active {
+      color: #fff;
+      background: var(--olive);
+    }
+
+    .badge {
+      position: absolute;
+      top: 8px;
+      right: 22%;
+      background: var(--terracotta);
+      color: #fff;
+      font-size: 0.72em;
+      border-radius: 999px;
+      padding: 1px 6px;
+      min-width: 20px;
+      text-align: center;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="header-top">
+      <h1>¿Qué comemos hoy?</h1>
+      <div class="font-controls">
+        <button class="font-btn" id="fontDown" aria-label="Reducir letra">A-</button>
+        <button class="font-btn" id="fontUp" aria-label="Agrandar letra">A+</button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- PESTAÑA HOY -->
+    <section id="view-hoy" class="view active">
+      <div class="mode-bar">
+        <button class="mode-btn" data-mode="oviedo">Oviedo</button>
+        <button class="mode-btn" data-mode="caravana">Caravana</button>
+        <button class="mode-btn" data-mode="luena">Luena</button>
+      </div>
+
+      <div class="date-row">
+        <button class="day-nav-btn" id="prevDay">‹ Ayer</button>
+        <div class="date-title" id="dateTitle"></div>
+        <button class="day-nav-btn" id="nextDay">Mañana ›</button>
+      </div>
+      <div class="subtitle" id="daySubtitle"></div>
+
+      <div id="fiestaContainer"></div>
+      <div id="menuContainer"></div>
+
+      <button class="btn btn-primary" id="btnAccept">✓ Me sirve</button>
+      <button class="btn btn-secondary" id="btnSwap">↻ Cambiar plato</button>
+      <button class="btn btn-soft" id="btnEatOut">Hoy comemos fuera</button>
+    </section>
+
+    <!-- PESTAÑA COMPRA -->
+    <section id="view-compra" class="view">
+      <div class="add-row">
+        <input id="newItemInput" class="text-input" type="text" placeholder="Añadir merienda, limpieza, pan…" />
+        <button id="addItemBtn" class="btn btn-primary btn-small">Añadir</button>
+      </div>
+
+      <div class="section-divider">
+        <span id="pendingCount">Pendiente</span>
+      </div>
+      <ul id="pendingList" class="shop-list"></ul>
+      <p id="emptyShopMsg" style="color:var(--muted); text-align:center; padding:18px 0; display:none;">
+        Tu lista está vacía. Añade cosas arriba o toca ingredientes en el menú o en Ideas.
+      </p>
+
+      <div id="doneSection" style="display:none;">
+        <div class="section-divider">
+          <span>Ya en el carro</span>
+          <button id="clearDoneBtn" class="btn btn-soft btn-small">Vaciar comprados</button>
+        </div>
+        <ul id="doneList" class="shop-list"></ul>
+      </div>
+    </section>
+
+    <!-- PESTAÑA IDEAS -->
+    <section id="view-ideas" class="view">
+      <div class="filter-row">
+        <button class="toggle-pill active" data-filter="todas">Todas</button>
+        <button class="toggle-pill" data-filter="confianza">★ De confianza</button>
+        <button class="toggle-pill" data-filter="cuchara">Cuchara</button>
+        <button class="toggle-pill" data-filter="pescado">Pescado</button>
+        <button class="toggle-pill" data-filter="carne">Carne</button>
+        <button class="toggle-pill" data-filter="huerta">Huerta</button>
+      </div>
+
+      <button class="btn btn-secondary" id="openAddRecipe">＋ Añade NunchiReceta</button>
+      <div id="ideasContainer"></div>
+    </section>
+  </main>
+
+  <!-- MODAL AÑADE NUNCHIRECETA -->
+  <div class="modal-backdrop" id="recipeModal">
+    <div class="modal-sheet">
+      <h2 style="margin:0 0 8px;">Añade NunchiReceta</h2>
+      <label for="recTitle">Nombre del plato</label>
+      <input id="recTitle" class="text-input" style="width:100%;" type="text" placeholder="Ej. Merluza al horno con almejas" />
+
+      <label for="recCat">Tipo</label>
+      <select id="recCat" class="text-input" style="width:100%;">
+        <option value="cuchara">Cuchara</option>
+        <option value="pescado">Pescado</option>
+        <option value="carne">Carne</option>
+        <option value="huerta">Huerta</option>
+      </select>
+
+      <label for="recIngs">Ingredientes (opcional, uno por línea)</label>
+      <textarea id="recIngs" placeholder="Merluza&#10;Almejas&#10;Patatas&#10;Ajo y perejil"></textarea>
+
+      <div style="display:flex; gap:10px; margin-top:16px;">
+        <button class="btn btn-soft" id="cancelRecipe" style="margin:0;">Cancelar</button>
+        <button class="btn btn-primary" id="saveRecipe" style="margin:0;">Guardar receta</button>
+      </div>
+    </div>
+  </div>
+
+  <div class="toast" id="toast"></div>
+
+  <nav class="bottom-nav">
+    <button class="nav-btn active" data-view="hoy">
+      <span class="nav-icon">🍽️</span>
+      <span>Hoy</span>
+    </button>
+    <button class="nav-btn" data-view="compra">
+      <span class="nav-icon">🛒</span>
+      <span>Compra</span>
+      <span class="badge" id="cartBadge" style="display:none;">0</span>
+    </button>
+    <button class="nav-btn" data-view="ideas">
+      <span class="nav-icon">💡</span>
+      <span>Ideas</span>
+    </button>
+  </nav>
+
+  <script>
+    const FISH_POOL = [
+      { name: "Merluza a la plancha", sub: "Con patatas cocidas", ings: ["Merluza", "Patatas", "Aceite de oliva", "Ajo"] },
+      { name: "Salmón a la plancha", sub: "Con limón o verdura al vapor", ings: ["Salmón", "Limón", "Brócoli o judías verdes"] },
+      { name: "Bocartes fritos o rebozados", sub: "Con ensalada sencilla", ings: ["Bocartes", "Harina", "Aceite de oliva"] }
+    ];
+
+    const SUMMER_POOL = [
+      { name: "Gazpacho casero", sub: "Bien fresquito", ings: ["Tomates maduros", "Pepino", "Pimiento verde", "Pan del día anterior", "Aceite de oliva"] },
+      { name: "Sardinas a la plancha", sub: "Con patatas cocidas o tomate", ings: ["Sardinas", "Patatas", "Sal gorda"] },
+      { name: "Bonito a la plancha", sub: "Con ensalada de tomate", ings: ["Bonito", "Tomates", "Aceite de oliva"] }
+    ];
+
+    const SATUR_DINNERS = [
+      "Tomate con queso fresco",
+      "Tortilla francesa",
+      "Filete a la plancha",
+      "Sobras"
+    ];
+
+    const LUENA_DINNERS = [
+      "Tortilla de patata",
+      "Sándwich",
+      "Huevo frito",
+      "Tomate con queso fresco"
+    ];
+
+    const FIESTAS_OVIEDO = [
+      { match: "2026-05-14", title: "La Ascensión", primero: "Menestra de verduras", segundo: "Carne gobernada con patatas", ings: ["Verduras para menestra", "Carne de ternera para guisar", "Patatas"] },
+      { match: "2026-05-26", title: "Martes de Campo", primero: "Empanada o entremeses", segundo: "Bollo preñao", ings: ["Bollo preñao", "Empanada"] },
+      { match: "2027-05-06", title: "La Ascensión", primero: "Menestra de verduras", segundo: "Carne gobernada con patatas", ings: ["Verduras para menestra", "Carne de ternera para guisar", "Patatas"] },
+      { match: "2027-05-18", title: "Martes de Campo", primero: "Empanada o entremeses", segundo: "Bollo preñao", ings: ["Bollo preñao", "Empanada"] },
+      { match: "09-21", title: "San Mateo", primero: "Entremeses variados", segundo: "Pollo o pescado al gusto", ings: ["Embutido para entremeses", "Pollo o pescado"] },
+      { match: "10-19", title: "El Desarme", primero: "Garbanzos con bacalao y espinacas", segundo: "Callos o arroz con leche", ings: ["Garbanzos", "Bacalao", "Espinacas", "Arroz con leche"] },
+      { match: "04-12", title: "Día del Bollo", primero: "Bollo preñao", segundo: "Comida de fiesta", ings: ["Bollo preñao"] }
+    ];
+
+    const DEFAULT_RECIPES = [
+      // --- DE CUCHARA (24) ---
+      { id: "c1", title: "Fabada asturiana ligera", cat: "cuchara", ings: ["Fabes", "Chorizo", "Morcilla", "Lacón"], steps: [] },
+      { id: "c2", title: "Verdinas con almejas", cat: "cuchara", ings: ["Verdinas", "Almejas", "Ajo", "Cebolla"], steps: [] },
+      { id: "c3", title: "Pote asturiano", cat: "cuchara", ings: ["Fabes", "Berza", "Patatas", "Compango"], steps: [] },
+      { id: "c4", title: "Garbanzos con bacalao y espinacas", cat: "cuchara", ings: ["Garbanzos", "Bacalao", "Espinacas", "Huevo"], steps: [] },
+      { id: "c5", title: "Lentejas estofadas con chorizo", cat: "cuchara", ings: ["Lentejas", "Chorizo", "Zanahoria", "Patatas"], steps: [] },
+      { id: "c6", title: "Marmitako de bonito", cat: "cuchara", ings: ["Bonito", "Patatas", "Pimiento verde", "Tomate"], steps: [] },
+      { id: "c7", title: "Sopa de pescado casera", cat: "cuchara", ings: ["Merluza o rape", "Gambas", "Puerro", "Pan"], steps: [] },
+      { id: "c8", title: "Patatas con costilla", cat: "cuchara", ings: ["Patatas", "Costilla de cerdo", "Pimiento", "Pimentón"], steps: [] },
+      { id: "c9", title: "Alubias con gambas", cat: "cuchara", ings: ["Alubias blancas", "Gambas", "Ajo", "Puerro"], steps: [] },
+      { id: "c10", title: "Alubias rojas con sacramentos", cat: "cuchara", ings: ["Alubias rojas", "Chorizo", "Morcilla", "Tocino"], steps: [] },
+      { id: "c11", title: "Fabes con pulpo", cat: "cuchara", ings: ["Fabes", "Pulpo cocido", "Cebolla", "Ajo"], steps: [] },
+      { id: "c12", title: "Garbanzos con langostinos", cat: "cuchara", ings: ["Garbanzos", "Langostinos", "Cebolla", "Ajo"], steps: [] },
+      { id: "c13", title: "Lentejas con verduras y arroz", cat: "cuchara", ings: ["Lentejas", "Arroz", "Zanahoria", "Calabacín"], steps: [] },
+      { id: "c14", title: "Patatas a la riojana", cat: "cuchara", ings: ["Patatas", "Chorizo", "Pimiento", "Pimentón"], steps: [] },
+      { id: "c15", title: "Patatas con almejas en salsa verde", cat: "cuchara", ings: ["Patatas", "Almejas", "Ajo", "Perejil"], steps: [] },
+      { id: "c16", title: "Sopa de ajo (castellana)", cat: "cuchara", ings: ["Pan duro", "Ajo", "Pimentón", "Huevo", "Jamón"], steps: [] },
+      { id: "c17", title: "Sopa de marisco sencilla", cat: "cuchara", ings: ["Gambas", "Mejillones", "Pescado blanco", "Fideos"], steps: [] },
+      { id: "c18", title: "Crema de calabaza y zanahoria", cat: "cuchara", ings: ["Calabaza", "Zanahoria", "Patata", "Puerro"], steps: [] },
+      { id: "c19", title: "Puré de puerros y patata", cat: "cuchara", ings: ["Puerros", "Patatas", "Aceite de oliva"], steps: [] },
+      { id: "c20", title: "Crema de calabacín con queso fresco", cat: "cuchara", ings: ["Calabacín", "Patata", "Queso fresco"], steps: [] },
+      { id: "c21", title: "Cocido montañés", cat: "cuchara", ings: ["Alubias blancas", "Berza", "Compango"], steps: [] },
+      { id: "c22", title: "Cocido madrileño", cat: "cuchara", ings: ["Garbanzos", "Morcillo", "Pollo", "Repollo", "Fideos"], steps: [] },
+      { id: "c23", title: "Guiso de patatas con bacalao", cat: "cuchara", ings: ["Patatas", "Bacalao", "Cebolla", "Ajo"], steps: [] },
+      { id: "c24", title: "Arroz caldoso de verduras y pollo", cat: "cuchara", ings: ["Arroz", "Pollo", "Pimiento", "Judías verdes"], steps: [] },
+
+      // --- PESCADO Y MARISCO (18) ---
+      { id: "p1", title: "Merluza a la sidra", cat: "pescado", ings: ["Merluza", "Sidra natural", "Almejas", "Manzana"], steps: [] },
+      { id: "p2", title: "Lubina al horno con patatas panadera", cat: "pescado", ings: ["Lubina", "Patatas", "Cebolla", "Limón"], steps: [] },
+      { id: "p3", title: "Dorada al horno con limón y ajo", cat: "pescado", ings: ["Dorada", "Patatas", "Limón", "Ajo"], steps: [] },
+      { id: "p4", title: "Bacalao al pil-pil", cat: "pescado", ings: ["Bacalao", "Ajo", "Aceite de oliva", "Guindilla"], steps: [] },
+      { id: "p5", title: "Bacalao a la vizcaína", cat: "pescado", ings: ["Bacalao", "Cebolla", "Pimiento choricero", "Ajo"], steps: [] },
+      { id: "p6", title: "Salmón al horno con eneldo y limón", cat: "pescado", ings: ["Salmón", "Limón", "Eneldo", "Patatas"], steps: [] },
+      { id: "p7", title: "Calamares en su tinta con arroz blanco", cat: "pescado", ings: ["Calamares", "Tinta", "Cebolla", "Arroz"], steps: [] },
+      { id: "p8", title: "Chipirones encebollados", cat: "pescado", ings: ["Chipirones", "Cebolla", "Ajo", "Vino blanco"], steps: [] },
+      { id: "p9", title: "Merluza en salsa verde con guisantes", cat: "pescado", ings: ["Merluza", "Guisantes", "Ajo", "Perejil"], steps: [] },
+      { id: "p10", title: "Merluza a la plancha con refrito de ajo", cat: "pescado", ings: ["Merluza", "Ajo", "Aceite de oliva", "Guindilla"], steps: [] },
+      { id: "p11", title: "Bonito encebollado", cat: "pescado", ings: ["Bonito", "Cebolla", "Ajo", "Vino blanco"], steps: [] },
+      { id: "p12", title: "Bonito con tomate casero", cat: "pescado", ings: ["Bonito", "Tomate frito o maduros", "Cebolla"], steps: [] },
+      { id: "p13", title: "Sardinas a la plancha con patatas", cat: "pescado", ings: ["Sardinas", "Patatas", "Sal gorda", "Limón"], steps: [] },
+      { id: "p14", title: "Bocartes rebozados con ensalada", cat: "pescado", ings: ["Bocartes", "Harina", "Huevo", "Lechuga"], steps: [] },
+      { id: "p15", title: "Rape en salsa americana", cat: "pescado", ings: ["Rape", "Gambas", "Tomate", "Cebolla"], steps: [] },
+      { id: "p16", title: "Lenguado a la menier", cat: "pescado", ings: ["Lenguado", "Mantequilla", "Limón", "Perejil"], steps: [] },
+      { id: "p17", title: "Trucha al horno con jamón", cat: "pescado", ings: ["Trucha", "Jamón serrano", "Limón", "Ajo"], steps: [] },
+      { id: "p18", title: "Gambas al ajillo", cat: "pescado", ings: ["Gambas", "Ajo", "Guindilla", "Aceite de oliva"], steps: [] },
+
+      // --- CARNE (18) ---
+      { id: "m1", title: "Carrilleras estofadas al vino tinto", cat: "carne", ings: ["Carrilleras", "Vino tinto", "Zanahoria", "Cebolla"], steps: [] },
+      { id: "m2", title: "Pollo al ajillo con patatas", cat: "carne", ings: ["Pollo", "Ajo", "Patatas", "Vino blanco"], steps: [] },
+      { id: "m3", title: "Redondo de ternera en salsa", cat: "carne", ings: ["Redondo de ternera", "Cebolla", "Zanahoria", "Vino blanco"], steps: [] },
+      { id: "m4", title: "Albóndigas en salsa de tomate", cat: "carne", ings: ["Carne picada", "Tomate", "Ajo", "Pan rallado"], steps: [] },
+      { id: "m5", title: "Conejo al ajillo", cat: "carne", ings: ["Conejo", "Ajo", "Vino blanco", "Patatas"], steps: [] },
+      { id: "m6", title: "Chuletas de cerdo con pimientos asados", cat: "carne", ings: ["Chuletas de cerdo", "Pimientos rojos", "Ajo"], steps: [] },
+      { id: "m7", title: "Filetes de ternera con patatas", cat: "carne", ings: ["Filetes de ternera", "Patatas", "Lechuga"], steps: [] },
+      { id: "m8", title: "Pechugas de pollo en salsa de limón", cat: "carne", ings: ["Pechugas de pollo", "Limón", "Ajo", "Perejil"], steps: [] },
+      { id: "m9", title: "Solomillo de cerdo con cebolla caramelizada", cat: "carne", ings: ["Solomillo de cerdo", "Cebolla", "Aceite de oliva"], steps: [] },
+      { id: "m10", title: "Ternera guisada con guisantes", cat: "carne", ings: ["Ternera para guisar", "Guisantes", "Zanahoria", "Patatas"], steps: [] },
+      { id: "m11", title: "Costillas de cerdo al horno con patatas", cat: "carne", ings: ["Costillas de cerdo", "Patatas", "Ajo", "Perejil"], steps: [] },
+      { id: "m12", title: "Lomo de cerdo adobado a la plancha", cat: "carne", ings: ["Lomo adobado", "Patatas", "Pimiento"], steps: [] },
+      { id: "m13", title: "Pollo guisado con champiñones", cat: "carne", ings: ["Pollo", "Champiñones", "Cebolla", "Vino blanco"], steps: [] },
+      { id: "m14", title: "Croquetas caseras", cat: "carne", ings: ["Jamón o cocido", "Leche", "Harina", "Huevo"], steps: [] },
+      { id: "m15", title: "Carne gobernada al estilo de Oviedo", cat: "carne", ings: ["Ternera para guisar", "Cebolla", "Vino blanco", "Patatas"], steps: [] },
+      { id: "m16", title: "San Jacobos caseros", cat: "carne", ings: ["Lomo", "Queso", "Jamón", "Huevo", "Pan rallado"], steps: [] },
+      { id: "m17", title: "Ragú de ternera con arroz blanco", cat: "carne", ings: ["Ternera", "Zanahoria", "Tomate", "Arroz"], steps: [] },
+      { id: "m18", title: "Pechugas rellenas de jamón y queso", cat: "carne", ings: ["Pechugas de pollo", "Jamón", "Queso"], steps: [] },
+
+      // --- HUERTA Y RESULTONES (18) ---
+      { id: "h1", title: "Pimientos rellenos de carne o bacalao", cat: "huerta", ings: ["Pimientos del piquillo", "Carne o bacalao", "Tomate"], steps: [] },
+      { id: "h2", title: "Alcachofas con jamón", cat: "huerta", ings: ["Alcachofas", "Jamón serrano", "Ajo"], steps: [] },
+      { id: "h3", title: "Menestra de verduras", cat: "huerta", ings: ["Judías verdes", "Zanahoria", "Alcachofas", "Guisantes"], steps: [] },
+      { id: "h4", title: "Tortilla de patata jugosa", cat: "huerta", ings: ["Patatas", "Huevos", "Cebolla", "Aceite de oliva"], steps: [] },
+      { id: "h5", title: "Puerros gratinados con jamón", cat: "huerta", ings: ["Puerros", "Jamón york", "Queso para gratinar"], steps: [] },
+      { id: "h6", title: "Revuelto de setas y ajetes", cat: "huerta", ings: ["Setas", "Ajetes", "Huevos", "Ajo"], steps: [] },
+      { id: "h7", title: "Judías verdes con patatas cocidas", cat: "huerta", ings: ["Judías verdes", "Patatas", "Ajo", "Aceite de oliva"], steps: [] },
+      { id: "h8", title: "Brócoli al vapor con aceite y limón", cat: "huerta", ings: ["Brócoli", "Limón", "Aceite de oliva"], steps: [] },
+      { id: "h9", title: "Coliflor cocida con patata y pimentón", cat: "huerta", ings: ["Coliflor", "Patatas", "Pimentón", "Ajo"], steps: [] },
+      { id: "h10", title: "Pisto manchego con huevo frito", cat: "huerta", ings: ["Calabacín", "Pimiento", "Tomate", "Huevos"], steps: [] },
+      { id: "h11", title: "Berenjenas rellenas de carne", cat: "huerta", ings: ["Berenjenas", "Carne picada", "Tomate", "Queso"], steps: [] },
+      { id: "h12", title: "Calabacines rellenos de atún", cat: "huerta", ings: ["Calabacín", "Atún", "Tomate", "Queso"], steps: [] },
+      { id: "h13", title: "Ensalada templada de gulas y gambas", cat: "huerta", ings: ["Lechuga", "Gulas", "Gambas", "Ajo"], steps: [] },
+      { id: "h14", title: "Espárragos verdes a la plancha", cat: "huerta", ings: ["Espárragos verdes", "Queso curado", "Sal gorda"], steps: [] },
+      { id: "h15", title: "Acelgas rehogadas con ajo y jamón", cat: "huerta", ings: ["Acelgas", "Ajo", "Jamón serrano"], steps: [] },
+      { id: "h16", title: "Setas a la plancha con ajo y perejil", cat: "huerta", ings: ["Setas", "Ajo", "Perejil", "Aceite de oliva"], steps: [] },
+      { id: "h17", title: "Revuelto de espárragos y gambas", cat: "huerta", ings: ["Espárragos", "Gambas", "Huevos"], steps: [] },
+      { id: "h18", title: "Patatas panadera con cebolla y pimiento", cat: "huerta", ings: ["Patatas", "Cebolla", "Pimiento verde"], steps: [] }
+    ];
+
+    const state = {
+      mode: localStorage.getItem("qch_mode") || "oviedo",
+      fontSize: parseInt(localStorage.getItem("qch_font") || "19", 10),
+      dayOffset: 0,
+      swapIdx: 0,
+      activeCourses: { entremes: false, primero: true, segundo: true, postre: false },
+      eatingOutDays: JSON.parse(localStorage.getItem("qch_eatout") || "{}"),
+      acceptedDays: JSON.parse(localStorage.getItem("qch_accepted") || "{}"),
+      appliedFiestas: JSON.parse(localStorage.getItem("qch_fiestas") || "{}"),
+      shop: JSON.parse(localStorage.getItem("qch_shop") || "[]"),
+      favs: JSON.parse(localStorage.getItem("qch_favs") || "[]"),
+      customRecipes: JSON.parse(localStorage.getItem("qch_custom_recipes") || "[]"),
+      ideasFilter: "todas"
+    };
+
+    function save() {
+      localStorage.setItem("qch_mode", state.mode);
+      localStorage.setItem("qch_font", String(state.fontSize));
+      localStorage.setItem("qch_eatout", JSON.stringify(state.eatingOutDays));
+      localStorage.setItem("qch_accepted", JSON.stringify(state.acceptedDays));
+      localStorage.setItem("qch_fiestas", JSON.stringify(state.appliedFiestas));
+      localStorage.setItem("qch_shop", JSON.stringify(state.shop));
+      localStorage.setItem("qch_favs", JSON.stringify(state.favs));
+      localStorage.setItem("qch_custom_recipes", JSON.stringify(state.customRecipes));
+    }
+
+    function showToast(msg) {
+      const el = document.getElementById("toast");
+      el.textContent = msg;
+      el.classList.add("show");
+      clearTimeout(showToast._t);
+      showToast._t = setTimeout(() => el.classList.remove("show"), 1800);
+    }
+
+    function getCurrentDate() {
+      const d = new Date();
+      d.setHours(12, 0, 0, 0);
+      d.setDate(d.getDate() + state.dayOffset);
+      return d;
+    }
+
+    function dateKey(d) {
+      return d.toISOString().slice(0, 10);
+    }
+
+    function getSeason(d) {
+      const m = d.getMonth() + 1;
+      if (m === 12 || m <= 2) return "Invierno";
+      if (m <= 5) return "Primavera";
+      if (m <= 8) return "Verano";
+      return "Otoño";
+    }
+
+    function getFiestaForDate(d) {
+      if (state.mode !== "oviedo") return null;
+      const full = dateKey(d);
+      const md = full.slice(5);
+      return FIESTAS_OVIEDO.find(f => f.match === full || f.match === md) || null;
+    }
+
+    function buildMenuForDate(d) {
+      const dow = d.getDay();
+      const key = dateKey(d);
+      const fiesta = getFiestaForDate(d);
+      if (fiesta && state.appliedFiestas[key]) {
+        return {
+          single: false,
+          primero: { name: fiesta.primero, sub: "Menú típico de " + fiesta.title, ings: fiesta.ings },
+          segundo: { name: fiesta.segundo, sub: "", ings: [] },
+          nunchi: dow === 2 ? "¡Akelarre! No cena en casa" : "Ensalada con kiwi y queso fresco",
+          satur: dow === 2 ? "Bocadillo de sardinillas" : SATUR_DINNERS[(d.getDate() + state.swapIdx) % SATUR_DINNERS.length]
+        };
+      }
+
+      const fish = FISH_POOL[(d.getDate() + state.swapIdx) % FISH_POOL.length];
+      const summer = SUMMER_POOL[(d.getDate() + state.swapIdx) % SUMMER_POOL.length];
+
+      if (state.mode === "caravana") {
+        return {
+          single: false,
+          primero: { name: summer.name, sub: summer.sub, ings: summer.ings },
+          segundo: { name: SUMMER_POOL[(d.getDate() + state.swapIdx + 1) % SUMMER_POOL.length].name, sub: "Ligero y rápido", ings: [] },
+          nunchi: dow === 2 ? "¡Akelarre! No cena en casa" : "Ensalada con kiwi y queso fresco",
+          satur: dow === 2 ? "Bocadillo de sardinillas" : SATUR_DINNERS[(d.getDate() + state.swapIdx) % SATUR_DINNERS.length]
+        };
+      }
+
+      if (state.mode === "luena") {
+        const isCroquetas = d.getDate() % 2 === 0;
+        const main = isCroquetas
+          ? { name: "Croquetas caseras", sub: "Con ensalada", ings: ["Croquetas", "Lechuga", "Tomate"] }
+          : { name: "Cocido montañés", sub: "Olla para compartir", ings: ["Alubias blancas", "Berza", "Compango"] };
+        return {
+          single: false,
+          primero: main,
+          segundo: dow === 0 ? { name: "Chuletas de cerdo", sub: "Para el grupo", ings: ["Chuletas de cerdo"] } : fish,
+          nunchi: dow === 2 ? "¡Akelarre! No cena en casa" : "Ensalada con kiwi y queso fresco",
+          satur: LUENA_DINNERS[(d.getDate() + state.swapIdx) % LUENA_DINNERS.length]
+        };
+      }
+
+      const menu = {
+        single: false,
+        primero: { name: "Puré de verduras", sub: "", ings: ["Zanahoria", "Puerro", "Calabacín", "Patatas"] },
+        segundo: fish,
+        nunchi: dow === 2 ? "¡Akelarre! No cena en casa" : "Ensalada con kiwi y queso fresco",
+        satur: dow === 2 ? "Bocadillo de sardinillas" : SATUR_DINNERS[(d.getDate() + state.swapIdx) % SATUR_DINNERS.length]
+      };
+
+      if (dow === 1) {
+        menu.single = true;
+        menu.primero = { name: "Lentejas con chorizo", sub: "Plato único", ings: ["Lentejas", "Chorizo", "Zanahoria", "Patatas"] };
+        menu.segundo = null;
+      } else if (dow === 2) {
+        menu.primero = { name: "Puré de verduras", sub: "", ings: ["Zanahoria", "Puerro", "Patatas"] };
+        menu.segundo = fish;
+      } else if (dow === 3) {
+        menu.primero = null;
+        menu.segundo = fish;
+      } else if (dow === 4) {
+        menu.primero = { name: "Puré de verduras", sub: "", ings: ["Calabacín", "Puerro", "Patatas"] };
+        menu.segundo = (d.getDate() + state.swapIdx) % 2 === 0
+          ? { name: "Pollo con arroz", sub: "", ings: ["Pollo", "Arroz", "Pimiento"] }
+          : { name: "Conejo guisado", sub: "", ings: ["Conejo", "Cebolla", "Vino blanco"] };
+      } else if (dow === 5) {
+        menu.single = true;
+        menu.primero = (Math.floor(d.getDate() / 7) + state.swapIdx) % 2 === 0
+          ? { name: "Alubias con gambas", sub: "Plato único", ings: ["Alubias blancas", "Gambas"] }
+          : { name: "Garbanzos con bacalao", sub: "Plato único", ings: ["Garbanzos", "Bacalao", "Espinacas"] };
+        menu.segundo = null;
+      } else if (dow === 6) {
+        const satOpts = [
+          { name: "Pollo con arroz", sub: "", ings: ["Pollo", "Arroz"] },
+          { name: "Conejo guisado", sub: "", ings: ["Conejo", "Patatas"] },
+          { name: "Espaguetis a la boloñesa", sub: "Cada dos semanas", ings: ["Espaguetis", "Carne picada", "Tomate frito"] }
+        ];
+        menu.single = true;
+        menu.primero = satOpts[(d.getDate() + state.swapIdx) % satOpts.length];
+        menu.segundo = null;
+      } else if (dow === 0) {
+        menu.single = true;
+        menu.primero = { name: "Chuletas de cerdo", sub: "Comida de domingo", ings: ["Chuletas de cerdo", "Patatas"] };
+        menu.segundo = null;
+      }
+      return menu;
+    }
+
+    function addIngredient(name) {
+      const clean = name.trim();
+      if (!clean) return false;
+      const exists = state.shop.some(i => !i.done && i.text.toLowerCase() === clean.toLowerCase());
+      if (exists) {
+        showToast("Ya está en tu lista");
+        return false;
+      }
+      state.shop.unshift({ id: Date.now() + "-" + Math.random().toString(36).slice(2, 6), text: clean, done: false });
+      save();
+      renderShop();
+      showToast("Añadido: " + clean);
+      return true;
+    }
+
+    function isInShop(name) {
+      return state.shop.some(i => !i.done && i.text.toLowerCase() === name.toLowerCase());
+    }
+
+    function renderHoy() {
+      const d = getCurrentDate();
+      const key = dateKey(d);
+      const dayName = d.toLocaleDateString("es-ES", { weekday: "long" });
+      const capDay = dayName.charAt(0).toUpperCase() + dayName.slice(1);
+      const monthName = d.toLocaleDateString("es-ES", { month: "long" });
+
+      document.getElementById("dateTitle").textContent = `${capDay}, ${d.getDate()} de ${monthName}`;
+
+      const modeLabel = state.mode === "oviedo" ? "Oviedo · 2 personas" : state.mode === "caravana" ? "Caravana · ligero" : "Luena · grupo";
+      document.getElementById("daySubtitle").textContent = `${getSeason(d)} · ${modeLabel}`;
+
+      document.querySelectorAll(".mode-btn").forEach(b => {
+        b.classList.toggle("active", b.dataset.mode === state.mode);
+      });
+
+      const fiesta = getFiestaForDate(d);
+      const fc = document.getElementById("fiestaContainer");
+      if (fiesta) {
+        const applied = !!state.appliedFiestas[key];
+        fc.innerHTML = `
+          <div class="fiesta-banner">
+            <strong>Hoy toca día de ${fiesta.title}</strong>
+            <span>${applied ? "Estás viendo el menú típico." : "¿Quieres aplicar el menú clásico de esta fiesta?"}</span>
+            <div class="fiesta-actions">
+              <button class="btn btn-secondary btn-small" id="applyFiestaBtn">${applied ? "Seguir con lo normal" : "Aplicar menú típico"}</button>
+            </div>
+          </div>`;
+        document.getElementById("applyFiestaBtn").onclick = () => {
+          state.appliedFiestas[key] = !applied;
+          save();
+          renderHoy();
+        };
+      } else {
+        fc.innerHTML = "";
+      }
+
+      const mc = document.getElementById("menuContainer");
+      const eatingOut = !!state.eatingOutDays[key];
+      document.getElementById("btnEatOut").textContent = eatingOut ? "Volver al menú de casa" : "Hoy comemos fuera";
+
+      if (eatingOut) {
+        mc.innerHTML = `<div class="card eating-out-box"><strong>Hoy comemos fuera</strong><p style="margin:6px 0 0;">A disfrutar sin cocinar.</p></div>`;
+        return;
+      }
+
+      const menu = buildMenuForDate(d);
+      const accepted = !!state.acceptedDays[key];
+      document.getElementById("btnAccept").textContent = accepted ? "✓ Menú guardado para hoy" : "✓ Me sirve";
+
+      let comidaHtml = `<div class="card"><div class="card-title"><span>🍲 Comida</span></div>`;
+      if (state.activeCourses.entremes) {
+        comidaHtml += `<div class="course-row"><div class="course-label">Entremés</div><div class="course-name">Entremeses al gusto</div></div>`;
+      }
+      if (menu.primero && state.activeCourses.primero) {
+        comidaHtml += `<div class="course-row"><div class="course-label">${menu.single ? "Plato único" : "1.º"}</div><div class="course-name">${menu.primero.name}</div>${menu.primero.sub ? `<div class="course-sub">${menu.primero.sub}</div>` : ""}</div>`;
+      }
+      if (menu.segundo && state.activeCourses.segundo) {
+        comidaHtml += `<div class="course-row"><div class="course-label">2.º</div><div class="course-name">${menu.segundo.name}</div>${menu.segundo.sub ? `<div class="course-sub">${menu.segundo.sub}</div>` : ""}</div>`;
+      }
+      if (state.activeCourses.postre) {
+        comidaHtml += `<div class="course-row"><div class="course-label">Postre</div><div class="course-name">Fruta o yogur</div></div>`;
+      }
+
+      comidaHtml += `<div class="pill-row">
+        ${[["entremes","Entremés"],["primero","Primero"],["segundo","Segundo"],["postre","Postre"]]
+          .map(([k, lbl]) => `<button class="toggle-pill ${state.activeCourses[k] ? "active" : ""}" data-course="${k}">${lbl}</button>`).join("")}
+      </div>`;
+
+      const allIngs = [...new Set([...(menu.primero?.ings || []), ...(menu.segundo?.ings || [])])];
+      if (allIngs.length) {
+        comidaHtml += `<div style="margin-top:14px; font-size:0.85em; font-weight:700; color:var(--muted);">Toca para añadir al carrito:</div>
+          <div class="ing-list">
+            ${allIngs.map(ing => {
+              const added = isInShop(ing);
+              return `<button class="ing-pill ${added ? "added" : ""}" data-ing="${ing}"><span>${ing}</span><span class="ing-tick">${added ? "✓" : "＋"}</span></button>`;
+            }).join("")}
+          </div>
+          <button class="btn btn-soft btn-small" id="addAllMenuIngs" style="width:100%;">Añadir todos los que faltan</button>`;
+      }
+      comidaHtml += `</div>`;
+
+      const cenaHtml = `<div class="card">
+        <div class="card-title"><span>🌙 Cena</span></div>
+        <div class="course-row"><div class="course-label">Nunchi</div><div class="course-name">${menu.nunchi}</div></div>
+        <div class="course-row"><div class="course-label">Satur</div><div class="course-name">${menu.satur}</div></div>
+      </div>`;
+
+      mc.innerHTML = comidaHtml + cenaHtml;
+
+      mc.querySelectorAll("[data-course]").forEach(btn => {
+        btn.onclick = () => {
+          const c = btn.dataset.course;
+          state.activeCourses[c] = !state.activeCourses[c];
+          renderHoy();
+        };
+      });
+
+      mc.querySelectorAll("[data-ing]").forEach(btn => {
+        btn.onclick = () => {
+          addIngredient(btn.dataset.ing);
+          renderHoy();
+        };
+      });
+
+      const addAllBtn = document.getElementById("addAllMenuIngs");
+      if (addAllBtn) {
+        addAllBtn.onclick = () => {
+          let count = 0;
+          allIngs.forEach(i => { if (!isInShop(i)) { state.shop.unshift({ id: Date.now() + "-" + Math.random().toString(36).slice(2,6), text: i, done: false }); count++; } });
+          save(); renderShop(); renderHoy();
+          showToast(count ? `Añadidos ${count} ingredientes` : "Ya estaban todos");
+        };
+      }
+    }
+
+    function renderShop() {
+      const pending = state.shop.filter(i => !i.done);
+      const done = state.shop.filter(i => i.done);
+
+      const badge = document.getElementById("cartBadge");
+      badge.textContent = pending.length;
+      badge.style.display = pending.length > 0 ? "inline-block" : "none";
+
+      document.getElementById("pendingCount").textContent = `Pendiente (${pending.length})`;
+      document.getElementById("emptyShopMsg").style.display = state.shop.length === 0 ? "block" : "none";
+
+      const pList = document.getElementById("pendingList");
+      pList.innerHTML = pending.map(item => `
+        <li class="shop-item" data-id="${item.id}">
+          <span class="drag-handle" aria-label="Arrastrar">≡</span>
+          <div class="shop-check" data-toggle="${item.id}">
+            <span class="check-circle"></span>
+            <span class="shop-label">${item.text}</span>
+          </div>
+          <button class="del-btn" data-del="${item.id}" aria-label="Borrar">🗑️</button>
+        </li>`).join("");
+
+      const dSec = document.getElementById("doneSection");
+      dSec.style.display = done.length ? "block" : "none";
+      const dList = document.getElementById("doneList");
+      dList.innerHTML = done.map(item => `
+        <li class="shop-item done" data-id="${item.id}">
+          <div class="shop-check" data-toggle="${item.id}">
+            <span class="check-circle">✓</span>
+            <span class="shop-label">${item.text}</span>
+          </div>
+          <button class="del-btn" data-del="${item.id}" aria-label="Borrar">🗑️</button>
+        </li>`).join("");
+
+      document.querySelectorAll("[data-toggle]").forEach(el => {
+        el.onclick = () => {
+          const it = state.shop.find(x => x.id === el.dataset.toggle);
+          if (it) { it.done = !it.done; save(); renderShop(); }
+        };
+      });
+
+      document.querySelectorAll("[data-del]").forEach(el => {
+        el.onclick = () => {
+          state.shop = state.shop.filter(x => x.id !== el.dataset.del);
+          save(); renderShop();
+        };
+      });
+
+      let dragEl = null;
+      pList.querySelectorAll(".drag-handle").forEach(handle => {
+        handle.addEventListener("pointerdown", e => {
+          dragEl = handle.closest(".shop-item");
+          dragEl.classList.add("dragging");
+          handle.setPointerCapture(e.pointerId);
+        });
+        handle.addEventListener("pointermove", e => {
+          if (!dragEl) return;
+          const target = document.elementFromPoint(e.clientX, e.clientY)?.closest(".shop-item");
+          if (target && target !== dragEl && target.parentElement === pList) {
+            const rect = target.getBoundingClientRect();
+            const after = e.clientY > rect.top + rect.height / 2;
+            pList.insertBefore(dragEl, after ? target.nextSibling : target);
+          }
+        });
+        const finishDrag = () => {
+          if (!dragEl) return;
+          dragEl.classList.remove("dragging");
+          const newOrderIds = [...pList.querySelectorAll(".shop-item")].map(li => li.dataset.id);
+          const pendingMap = Object.fromEntries(state.shop.filter(i => !i.done).map(i => [i.id, i]));
+          const reordered = newOrderIds.map(id => pendingMap[id]).filter(Boolean);
+          state.shop = [...reordered, ...state.shop.filter(i => i.done)];
+          dragEl = null;
+          save();
+        };
+        handle.addEventListener("pointerup", finishDrag);
+        handle.addEventListener("pointercancel", finishDrag);
+      });
+    }
+
+    function renderIdeas() {
+      const all = [...state.customRecipes, ...DEFAULT_RECIPES];
+      let filtered = all;
+      if (state.ideasFilter === "confianza") filtered = all.filter(r => state.favs.includes(r.id));
+      else if (state.ideasFilter !== "todas") filtered = all.filter(r => r.cat === state.ideasFilter);
+
+      document.querySelectorAll("#view-ideas [data-filter]").forEach(b => {
+        b.classList.toggle("active", b.dataset.filter === state.ideasFilter);
+      });
+
+      const cont = document.getElementById("ideasContainer");
+      if (!filtered.length) {
+        cont.innerHTML = `<div class="card" style="text-align:center; color:var(--muted);">Aún no hay recetas en este filtro. Marca alguna con <strong>★ De confianza</strong> o añade una tuya.</div>`;
+        return;
+      }
+
+      const catLabels = { cuchara: "Cuchara", pescado: "Pescado", carne: "Carne", huerta: "Huerta" };
+
+      cont.innerHTML = filtered.map(r => {
+        const isFav = state.favs.includes(r.id);
+        const ingsHtml = (r.ings && r.ings.length)
+          ? `<div class="ing-list">${r.ings.map(ing => {
+              const added = isInShop(ing);
+              return `<button class="ing-pill ${added ? "added" : ""}" data-ring="${ing}"><span>${ing}</span><span class="ing-tick">${added ? "✓" : "＋"}</span></button>`;
+            }).join("")}</div>`
+          : "";
+        const stepsHtml = (r.steps && r.steps.length)
+          ? `<ol class="steps-list">${r.steps.map(s => `<li>${s}</li>`).join("")}</ol>`
+          : "";
+
+        return `<div class="card">
+          <div class="card-title">
+            <span>${r.title}</span>
+            <button class="fav-btn ${isFav ? "active" : ""}" data-fav="${r.id}">${isFav ? "★ De confianza" : "☆ Marcar"}</button>
+          </div>
+          <div class="recipe-meta">
+            <span class="meta-tag">${catLabels[r.cat] || "Casa"}</span>
+            ${r.custom ? `<span class="meta-tag">NunchiReceta</span>` : ""}
+          </div>
+          ${ingsHtml}
+          ${stepsHtml}
+        </div>`;
+      }).join("");
+
+      cont.querySelectorAll("[data-fav]").forEach(btn => {
+        btn.onclick = () => {
+          const id = btn.dataset.fav;
+          state.favs = state.favs.includes(id) ? state.favs.filter(x => x !== id) : [...state.favs, id];
+          save(); renderIdeas();
+        };
+      });
+
+      cont.querySelectorAll("[data-ring]").forEach(btn => {
+        btn.onclick = () => {
+          addIngredient(btn.dataset.ring);
+          renderIdeas();
+        };
+      });
+    }
+
+    document.documentElement.style.setProperty("--base-size", state.fontSize + "px");
+    document.getElementById("fontDown").onclick = () => {
+      state.fontSize = Math.max(16, state.fontSize - 2);
+      document.documentElement.style.setProperty("--base-size", state.fontSize + "px");
+      save();
+    };
+    document.getElementById("fontUp").onclick = () => {
+      state.fontSize = Math.min(25, state.fontSize + 2);
+      document.documentElement.style.setProperty("--base-size", state.fontSize + "px");
+      save();
+    };
+
+    document.querySelectorAll(".mode-btn").forEach(b => {
+      b.onclick = () => { state.mode = b.dataset.mode; state.swapIdx = 0; save(); renderHoy(); };
+    });
+
+    document.getElementById("prevDay").onclick = () => { state.dayOffset--; state.swapIdx = 0; renderHoy(); };
+    document.getElementById("nextDay").onclick = () => { state.dayOffset++; state.swapIdx = 0; renderHoy(); };
+
+    document.getElementById("btnAccept").onclick = () => {
+      const k = dateKey(getCurrentDate());
+      state.acceptedDays[k] = true;
+      save(); renderHoy();
+      showToast("Menú guardado para hoy");
+    };
+    document.getElementById("btnSwap").onclick = () => { state.swapIdx++; renderHoy(); };
+    document.getElementById("btnEatOut").onclick = () => {
+      const k = dateKey(getCurrentDate());
+      state.eatingOutDays[k] = !state.eatingOutDays[k];
+      save(); renderHoy();
+    };
+
+    const newInput = document.getElementById("newItemInput");
+    const submitNewItem = () => {
+      if (addIngredient(newInput.value)) { newInput.value = ""; }
+    };
+    document.getElementById("addItemBtn").onclick = submitNewItem;
+    newInput.addEventListener("keydown", e => { if (e.key === "Enter") submitNewItem(); });
+
+    document.getElementById("clearDoneBtn").onclick = () => {
+      state.shop = state.shop.filter(i => !i.done);
+      save(); renderShop();
+    };
+
+    document.querySelectorAll("#view-ideas [data-filter]").forEach(b => {
+      b.onclick = () => { state.ideasFilter = b.dataset.filter; renderIdeas(); };
+    });
+
+    const modal = document.getElementById("recipeModal");
+    document.getElementById("openAddRecipe").onclick = () => modal.classList.add("open");
+    document.getElementById("cancelRecipe").onclick = () => modal.classList.remove("open");
+    document.getElementById("saveRecipe").onclick = () => {
+      const title = document.getElementById("recTitle").value.trim();
+      const cat = document.getElementById("recCat").value;
+      const ings = document.getElementById("recIngs").value.split("\n").map(s => s.trim()).filter(Boolean);
+      if (!title) { showToast("Escribe al menos el nombre del plato"); return; }
+      state.customRecipes.unshift({ id: "c-" + Date.now(), title, cat, custom: true, ings, steps: [] });
+      save();
+      document.getElementById("recTitle").value = "";
+      document.getElementById("recIngs").value = "";
+      modal.classList.remove("open");
+      renderIdeas();
+      showToast("NunchiReceta guardada");
+    };
+
+    document.querySelectorAll(".nav-btn").forEach(btn => {
+      btn.onclick = () => {
+        const view = btn.dataset.view;
+        document.querySelectorAll(".nav-btn").forEach(b => b.classList.toggle("active", b === btn));
+        document.querySelectorAll(".view").forEach(v => v.classList.toggle("active", v.id === "view-" + view));
+        if (view === "ideas") renderIdeas();
+        if (view === "compra") renderShop();
+        if (view === "hoy") renderHoy();
+      };
+    });
+
+    renderHoy();
+    renderShop();
+    renderIdeas();
+  </script>
+</body>
+</html>
